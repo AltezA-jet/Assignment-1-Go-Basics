@@ -21,8 +21,6 @@ func RunMenu(){
 	lib := NewLibrary()
 	reader := bufio.NewReader(os.Stdin)
 	for{
-		
-
 		fmt.Println("1 Add, 2 Borrow, 3 Return, 4 List available, 0 Back")
 		fmt.Print("> ")
 		num, err := strconv.Atoi(readLine(reader))
