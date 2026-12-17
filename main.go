@@ -3,7 +3,7 @@ package main
 import (
 	"fmt"
 
-	// "github.com/AltezA-jet/Assignment-1-Go-Basics/bank"
+	"github.com/AltezA-jet/Assignment-1-Go-Basics/bank"
 	"github.com/AltezA-jet/Assignment-1-Go-Basics/company"
 	"github.com/AltezA-jet/Assignment-1-Go-Basics/library"
 	"github.com/AltezA-jet/Assignment-1-Go-Basics/shapes"
@@ -24,7 +24,7 @@ func main(){
 		}else if num==3{
 			company.RunMenu()
 		}else if num==4{
-			// bank.RunMenu()
+			bank.RunMenu()
 		}else if num==0{
 			return
 		}else{
