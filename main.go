@@ -10,6 +10,7 @@ import (
 )
 
 func main(){
+	
 
 	for{
 		var num int

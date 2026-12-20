@@ -64,4 +64,3 @@ func (l *Library) ListAvailableBooks() []Book{
 	return available
 
 }
-	
